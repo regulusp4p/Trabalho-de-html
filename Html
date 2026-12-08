@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rita Maia | Lash Designer</title> 
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Great+Vibes&family=Jost:wght@300;400;500&display=swap');
+     body {
+      background-color: #F8F4EE;
+    }
+    h1 {
+  font-family: 'Playfair Display', serif;
+  color: #4B4030;
+  font-size: 32px;
+  line-height: 1.1;
+}
+
+.dourado {
+  color: #B08D4A;
+}  
+    .sobre {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 60px 20px;
+  text-align: center;
+  line-height: 1.6;
+  color: #4B4030;
+}
+
+}
+    </style>
+    <style>
+/* Styles for the starter page. They only apply to its own classes. */
+.hello-page {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: #f5f2ed;
+  color: #1b1817;
+}
+
+.hello-card {
+  max-width: 28rem;
+  margin: 1.5rem;
+  padding: 2rem;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.08);
+}
+
+.hello-card h1 {
+  margin-top: 0;
+  color: #c2560c;
+}
+
+.hello-card button {
+  padding: 0.6rem 1.2rem;
+  border: 0;
+  border-radius: 8px;
+  background: #fe9615;
+  color: #1b1817;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 40px;
+}
+
+.caixa-foto {
+  width: 250px;
+  height: 320px;
+  border-radius: 10px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.caixa-foto img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.botão {
+  background-color: #B08D4A;
+  color: white !important;
+  padding: 14px 28px;
+  border-radius: 6px;
+  text-decoration: none;
+  display: inline-block:
+}
+h1 {
+  margin-bottom: 5px;
+  }
+.hero-texto{
+  text-align: center;
+  margin: 0 auto;
+}
+.frase-linha {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  padding: 40px 20px;
+}
+.frase-linha p {
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  color: #1A1A1A;
+  margin: 0;
+}
+.linha{
+  width: 80px;
+  height: 1px;
+  background-color: #B08D4A
+}
+.servicos {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: #FDFBF7;
+}
+
+.etiqueta {
+  letter-spacing: 4px;
+  font-size: 12px;
+  color: #B08D4A;
+}
+
+.servicos h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 42px;
+}
+
+.grade-servicos {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  max-width: 1100px;
+  margin: 30px auto 0;
+}
+
+.card img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.card img {
+  width: 100% !important;
+  height: auto !important;
+  aspect-ratio: 1 / 1 !important;
+  object-fit: cover !important;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.texto, .caixa-foto {
+  flex: 1 1 280px;
+  min-width: 0;
+}
+
+.caixa-foto img {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  display: block;
+  border-radius: 12px;
+}
+.sobre {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 60px 20px;
+  text-align: center;
+  line-height: 1.6;
+  color: #4B4030;
+}
+.logo-link {
+  display: flex;
+  align-items: center;
+}
+
+.logo-redonda {
+  width: 82px;
+  height: 82px; 
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid #C9A96A;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 5%;
+  background: #F8F4EE;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #4B4030;
+  font-size: 15px;
+}
+
+nav a.botao {
+  background: #A98467;
+  color: white;
+  padding: 10px 22px;
+  border-radius: 30px;
+}
+.etiqueta{
+  text-align: center;
+  padding: 25px 10px;
+  color: #A98467;
+  font-size: 14px;
+  letter-spacing: 2px; 
+}
+ h2{
+text-align: center;
+  color:  #B08D4A;
+   font-size: 32px;
+}
+p{
+  text-align: center;
+  max-width: 600px;
+  margin: 10px auto;
+}
+
+@media (max-width: 600px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .texto {
+    width: 100%;
+  }
+
+  .caixa-foto {
+    width: 100%;
+    margin-top: 20px;
+  }
+
+  .caixa-foto img {
+    width: 100%;
+    max-width: 350px;
+    margin: 0 auto;
+  }
+
+  h1 {
+    font-size: 28px;
+  } 
+  .botão{
+    display: block;
+    width: fit-content;
+    margin: 20px auto 0 auto; 
+  }
+ 
+.hero {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
+  padding: 30px 20px;
+}
+
+.texto {
+  width: 100%;
+  max-width: 600px;
+}
+
+.caixa-foto {
+  width: 100%;
+  max-width: 500px;
+  margin-top: 30px;
+}
+
+.caixa-foto img {
+  width: 100%;
+  display: block;
+}
+
+.btn {
+  display: block;
+  width: fit-content;
+  margin: 25px auto 0 auto;
+}
+
+h1 span {
+  color: #b9975b;
+}
+
+@media (min-width: 769px) {
+  .hero {
+    flex-direction: row;
+    text-align: left;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 50px 20px;
+  }
+
+  .texto {
+    width: 50%;
+    text-align: left;
+  }
+
+  .caixa-foto {
+    width: 45%;
+    margin-top: 0;
+  } 
+ 
+}
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  nav {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+} 
+  @media (max-width: 768px) {
+  header {
+    flex-direction: row !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    padding: 10px 12px !important;
+    gap: 8px !important;
+  }
+
+  .logo img {
+    width: 55px !important;
+    height: 55px !important;
+  }
+
+  nav {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    gap: 8px !important;
+    flex-wrap: nowrap !important;
+  }
+
+  nav a {
+    font-size: 13px !important;
+    white-space: nowrap !important;
+  }
+
+  nav .btn {
+    padding: 6px 10px !important;
+    font-size: 13px !important;
+    margin: 0 !important;
+  }
+} 
+ @media (max-width: 768px) {
+  .botoes,
+  .botoes-contato,
+  .contato-botoes,
+  .social,
+  .redes,
+  .botoes-hero {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    justify-content: center !important;
+    align-items: center !important;
+    gap: 10px !important;
+    width: 100% !important;
+  }
+
+  .botoes a,
+  .botoes-contato a,
+  .contato-botoes a,
+  .social a,
+  .redes a,
+  .botoes-hero a {
+    flex: 1 1 45% !important;
+    width: 45% !important;
+    margin: 0 !important;
+    text-align: center !important;
+  }
+}
+  
+<\/style>
+
+
+</style>
+</head>
+    <body>
+     <header>
+       <a href="#inicio" class="logo-link">
+         <img src="https://i.postimg.cc/MTY28z6W/Whats-App-Image-2026-12-06-at-14-19-29.jpg" alt="Rita Maia" class="logo-redonda">
+         
+       </a>
+       <nav>
+         <a href="#inicio">Início</a>
+         <a href="#servicos">Serviços</a>
+         <a href="#sobre">Sobre</a>
+         <a href="#agendar" class=botao>Agendar</a>
+       </nav>
+     </header>
+      <section id="inicio" class="hero"> 
+        <div class="texto">
+          <p class="etiqueta">BELEZA EM CADA DETALHE</p>
+           <h1>Seu olhar merece<br>um toque de<br><span class="dourado">elegância</span></h1>
+        </div>
+        <div class="caixa-foto">
+          <img src="https://i.postimg.cc/vB64WWgV/extensao.jpg" alt="Cílios">
+        </div>
+      </section>
+      <a href="https://wa.me/5588992732454? text=Olá!%20Quero%20agendar"
+        class="botão">Agendar meu horário</a>
+      <br><br><br><br><br>
+      <div class="frase-linha">
+        <span class="linha"></span>
+        <p>Sua beleza, sua essência, seu olhar.</p>
+        <span class="linha"></span>
+      </div>
+     <section id="servicos" class="servicos"> 
+       <p class="etiqueta">NOSSOS PROCEDIMENTOS</p>
+       <h2>Conheça nossos serviços</h2>
+       <p class="subtitulo">Escolha seu estilo favorito e agende seu momento de cuidado.</p>
+       <div class="grade-servicos">
+         <div class="card">
+           <img src="https://i.postimg.cc/T1qCrT0R/Whats-App-Image-2026-12-06-at-09-36-32.jpg">
+           <h3>Volume Gringa</h3>
+           <p>R$ 140,00</p>
+         </div> 
+       <div class="card">
+         <img src="https://i.postimg.cc/BvBb9ym2/Whats-App-Image-2026-12-06-at-09-31-33.jpg">
+         <h3>Volume Egípcio</h3>
+         <p>R$ 110,00</p>
+       </div>
+         <div class="card">
+           <img src="https://i.postimg.cc/Kz42qswv/Whats-App-Image-2026-12-06-at-09-29-48.jpg">
+           <h3>Fox Eyes</h3>
+           <p>R$ 130,00</p>
+         </div>
+         <div class="card">
+           <img src="https://i.postimg.cc/Y0Hwrqjc/Whats-App-Image-2026-12-06-at-09-32-56.jpg">
+           <h3>Volume Brasileiro</h3>
+           <p>R$ 120,00</p>
+         </div>
+         <div class="card">
+           <img src="https://i.postimg.cc/8kRJgZz2/Whats-App-Image-2026-12-06-at-09-30-34.jpg">
+           <h3>Cílios Docinho</h3>
+           <p>R$ 120,00</p>
+         </div>
+         <div class="card">
+           <img src="https://i.postimg.cc/yNR6XNgC/Whats-App-Image-2026-12-06-at-09-27-55.jpg">
+           <h3>Volume Glamour</h3>
+           <p>R$ 130,00</p>
+         </div>
+           <div class="card">
+           <img src="https://i.postimg.cc/jSwRtjhc/Whats-App-Image-2026-12-06-at-09-34-38.jpg">
+           <h3>Brow Lamination</h3>
+           <p>R$ 40,00</p>
+           </div>
+         <div class="card">
+           <img src="https://i.postimg.cc/Prck3jks/Whats-App-Image-2026-12-06-at-09-37-18.jpg">
+           <h3>Lash Lifting</h3>
+           <p>R$ 50,00</p>
+         </div>
+       </div>
+     </section>
+       <p class="etiqueta">Rita Maia | Lash Designer</p>
+      <h2>Um olhar que te encanta.</h2>
+      <p>Cada detalhe importa. Nosso propósito é proporcionar uma experiência especial, com cuidado, delicadeza e dedicação em cada atendimento. Aqui, sua beleza é valorizada e seu olhar ganha ainda mais personalidade.</p>
+      <section id="sobre" class="sobre"> 
+        <br><br>
+        <p class="etiqueta">VAMOS AGENDAR?</p> 
+        <h1>Seu momento começa aqui.</h1>
+        <br><br> 
+        <div class="botoes">
+          <a class="botão" href="https://wa.me/5588992732454">WHATSAPP</a>
+          <a class="botão" href="https://instagram.com/ritinhalash_">INSTAGRAM</a>
+        </div>
+         <section id="agendar" class="agendar">  
+    </body>
+    </html>
+<script>
+// Script for the starter page. It does nothing if the button isn't there.
+const button = document.getElementById('greet');
+const message = document.getElementById('message');
+let clicks = 0;
+
+if (button && message) {
+  button.addEventListener('click', () => {
+    clicks += 1;
+    message.textContent = `Hello! You clicked ${clicks} time${clicks === 1 ? '' : 's'}.`;
+    console.log('Button clicked', clicks);
+  });
+}
+
+</script>
